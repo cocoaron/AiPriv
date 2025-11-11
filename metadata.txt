@@ -1,0 +1,3 @@
+Label map: {'O': 0, 'B-NAME': 1, 'I-NAME': 2, 'B-EMAIL': 3, 'I-EMAIL': 4, 'B-PHONE': 5, 'I-PHONE': 6, 'B-TRACKING': 7, 'I-TRACKING': 8, 'B-RRN': 9, 'I-RRN': 10, 'B-PASSPORT': 11, 'I-PASSPORT': 12, 'B-CREDIT_CARD': 13, 'I-CREDIT_CARD': 14, 'B-DRIVERS_LICENSE': 15, 'I-DRIVERS_LICENSE': 16, 'B-ADDRESS': 17, 'I-ADDRESS': 18, 'B-HEALTH': 19, 'I-HEALTH': 20}
+
+총 1038개의 데이터 샘플 (Template: 519개, LADAM: 1회, Faker: 1회)
